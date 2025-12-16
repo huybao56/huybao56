@@ -1,5 +1,10 @@
-## Hi there 👋
+## Hello there 👋
 
+I’m Bao, I'm currently working on student University of Greenwich Viet Nam
+
+My dream is become a developer mobile application with architecture infrastructure.
+
+I'm still new to github and currently learning
 <!--
 **huybao56/huybao56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
